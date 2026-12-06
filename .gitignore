@@ -1,0 +1,16 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+# node
+node_modules/
+dist/
+# local state
+.env
+backend/.env
+data/
+data-demo/
+*.sqlite3*
+.DS_Store

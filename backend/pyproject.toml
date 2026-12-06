@@ -1,0 +1,17 @@
+[project]
+name = "ai-code-reviewer"
+version = "1.0.0"
+description = "RAG-powered pull request review agent built on the Claude API"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008", "UP037", "UP042"]
